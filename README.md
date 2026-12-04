@@ -4,17 +4,16 @@ base_model:
   - Qwen/Qwen4-35B-A3B
 ---
 
-# 🦴 **Shani** — by Kalarislabs
+# kalki by kalarislabs
 
-**Shani** is an open post-training release from **Kalaris Labs** (Kalarislabs), built on **Qwen/Qwen4-35B-A3B** (Qwen4-35B-A3B) and released under the **Apache 2.0** license.
+**kalki* is an open post-training release from **Kalaris Labs** (Kalarislabs), built on **Qwen/Qwen4-35B-A3B** (Qwen4-35B-A3B) and released under the **Apache 2.0** license.
 
 This repository hosts part 1 of the **Shani release chain**: full fine-tune → LoRA adapter → quantized GGUF.
 
 ## Release chain
 
-1. **Full fine-tuned model — [Kalarislabs/Shani](https://huggingface.co/Kalarislabs/Shani)**
-2. **LoRA adapter — [Kalarislabs/Shani-LoRA](https://huggingface.co/Kalarislabs/Shani-LoRA)**
-3. **Quantized GGUF — [Kalarislabs/Shani-GGUF](https://huggingface.co/Kalarislabs/Shani-GGUF)**
+1. **Full fine-tuned model — https://huggingface.co/Kalarislabs/Kalki
+
 
 ## Base model — Qwen/Qwen4-35B-A3B
 
@@ -34,14 +33,3 @@ This repository hosts part 1 of the **Shani release chain**: full fine-tune → 
 
 - Terminal Bench 4.1, SWE-bench Verified, SWE-bench Pro (hard), DeepSWE, FrontierCode-AA, NL2Repo, APEX Agents; secondary: BFCL v3 tool calling, RULER long context, GSM8K / MATH-500 / MMLU-Pro.
 
-## Artifacts
-
-| Repo | Contents |
-|---|---|
-| Kalarislabs/Shani | Full fine-tuned (merged / full-precision) checkpoint |
-| Kalarislabs/Shani-LoRA | bf16 LoRA adapter (r=64, α=128, all-linear over attn + MoE gate/up/down) |
-| Kalarislabs/Shani-GGUF | Unsloth Dynamic v3.x GGUF (e.g. UD-Q4_K_XL / UD-IQ4_XS; UD-Q8_K_XL max quality) |
-
-## License
-
-Apache 2.0.
